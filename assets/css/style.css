@@ -1,3 +1,5 @@
+@import url(variaveis.css);
+
 * {
     box-sizing: border-box;
     font-family: cursive;
@@ -16,7 +18,7 @@ figure a{
 }
 
 header {
-    background-color: rgb(62, 76, 114);
+    background-color: var(--cor-principal);
     padding: 10px;
 }
 
@@ -33,7 +35,7 @@ header ul {
 
 
 body {
-    background-color: rgb(47, 66, 82);
+    background-color:var(--cor-secundaria);
     margin: 0;
 }
 
@@ -56,7 +58,7 @@ td {
 }
 
 th {
-    background-color: rgb(47, 53, 107);
+    background-color: rgb(94, 83, 60);
     color: rgb(247, 247, 247);
     text-align: left;
     text-transform: uppercase;
@@ -73,7 +75,7 @@ iframe {
 }
 
 img {
-    border: 3px solid rgb(48, 49, 107);
+    border: 3px solid rgb(88, 70, 53);
 }
 
 h1 {
@@ -86,7 +88,7 @@ h1 {
 h2 {
     color: rgb(245, 245, 245);
     text-align: center;
-    background-color: rgb(47, 53, 107);
+    background-color: rgb(85, 71, 55);
     text-transform: uppercase;
 }
 
@@ -98,10 +100,17 @@ footer {
     text-transform: uppercase;
 }
 
+#titulo{
+    background-image: url(../img/Bolo-de-Chocolat.webp);
+    height: 35vh;
+    margin-bottom: 15px;
+    background-repeat: no-repeat;
+}
+
 /* css da pagina index */
 figure{
-    background: rgb(48, 49, 107);
-    color: white;
+    background: var(--cor-principal);
+    color: rgb(255, 253, 253);
     text-align: center;
     font-weight: bold;
 }
