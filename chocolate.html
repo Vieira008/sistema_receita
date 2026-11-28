@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/bolo.css">
 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.css" />
 
 </head>
 
@@ -30,7 +33,7 @@
             <section id="titulo">
                 <h1>Bolo de Chocolate</h1>
             </section>
-        </section>
+        </section>  
 
         <section id="resumo">
             <table>
@@ -49,6 +52,13 @@
 
         <section id="midias">
             <img src="assets/img/bolochocolate.jpg" alt="Bolo de Chocolate" width="200">
+
+            <div class="f-carousel" id="myCarousel">
+                <div class="f-carousel__slide"><img src="assets/img/bolo3.jpg" alt="bolo"></div>
+                <div class="f-carousel__slide"><img src="assets/img/bolo4.jpg" alt="bolo2"></div>
+                <div class="f-carousel__slide"><img src="assets/img/bolo5.jpg" alt="bolo3"></div>
+            </div>
+
             <iframe width="320" height="215" src="https://www.youtube.com/embed/KnR8qB9p0WY?si=Vk9wvvUns9VBKLmP"
                 title="Video Receita Bolo de Chocolate" frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -90,6 +100,18 @@
     <footer>
         <p>Direitos autorais 2026</p>
     </footer>
+
+     <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.umd.js"></script>
+    <script>
+      Carousel(document.getElementById("myCarousel"), {
+        // Your custom options
+      }, {
+        Arrows,
+        Dots
+      }).init();
+    </script>
 
 </body>
 
