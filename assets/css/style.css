@@ -2,7 +2,7 @@
 
 * {
     box-sizing: border-box;
-    font-family: cursive;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 nav a {
@@ -42,8 +42,10 @@ body {
 main {
     width: 65%;
     background-color: beige;
-    margin: auto;
-    padding: 0 20px 10px 20px;
+    margin: auto    ;
+    padding: 10px 20px;
+    padding-top: 10px;
+    margin-top: 20px;
 }
 
 table {
@@ -75,14 +77,19 @@ iframe {
 }
 
 img {
-    border: 3px solid rgb(88, 70, 53);
+    border: 5px solid rgb(88, 70, 53);
+    background-position: center;
 }
 
 h1 {
     text-align: center;
-    font-size: 40px;
+    font-size: 70px;
     text-transform: uppercase;
     letter-spacing: 2px;
+    color: rgb(136, 102, 71);
+    background-color: var(--cor-principal);
+    border-radius: 10px;
+    width: 100%;
 }
 
 h2 {
@@ -100,12 +107,7 @@ footer {
     text-transform: uppercase;
 }
 
-#titulo{
-    background-image: url(../img/Bolo-de-Chocolat.webp);
-    height: 35vh;
-    margin-bottom: 15px;
-    background-repeat: no-repeat;
-}
+
 
 /* css da pagina index */
 figure{
@@ -121,7 +123,7 @@ figcaption{
 
 #receitas{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
 }
 
 #receitas img{
@@ -132,3 +134,17 @@ figcaption{
 
 
 /* final do css do index */
+
+#titulo{
+  
+    height: 3vh;
+    margin-bottom: 20px;
+    background-repeat: no-repeat;
+    background-position: 57%;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    background-attachment: fixed;
+}
